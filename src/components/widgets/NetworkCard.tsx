@@ -61,7 +61,7 @@ export function NetworkCard({ index }: { index: number }) {
   }, [])
 
   return (
-    <Card index={index} label="Network" tag={snap.netReal ? 'LIVE' : 'SIM'} tagAlways>
+    <Card index={index} label="Network" tag={snap.netReal ? 'LIVE' : 'SIM'} tagAlways className="network-card">
       <div className="metric">
         {shown}
         <small>MB/S</small>

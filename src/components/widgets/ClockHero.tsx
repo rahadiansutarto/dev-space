@@ -3,7 +3,7 @@ import { Card } from '../Card'
 import { Toggle } from '../Toggle'
 import { bus } from '../../system/telemetry'
 import { useTelemetry, useCtl } from '../../system/hooks'
-import { statusMessages } from '../../system/fake'
+import { statusMessages } from '../../system/space'
 import { play, SFX } from '../../system/sound'
 
 const pad = (n: number) => String(n).padStart(2, '0')
@@ -137,7 +137,7 @@ export function ClockHero({ index }: { index: number }) {
           </span>
         </>
       }
-      right={<>SYS.V4.0.1<br />Uptime {uptime}</>}
+      right={<>WORKPLACE.OS<br />Open {uptime}</>}
       className="hero"
       essential
     >
@@ -160,7 +160,7 @@ export function ClockHero({ index }: { index: number }) {
       <div className="hero-foot">
         <div>
           <div className="day">{p.weekday}</div>
-          <div className="mono-sub">
+          <div className="mono-sub hero-date">
             {p.day} {p.month.toUpperCase()} {p.year}<span className="week"> · WEEK {week}</span>
           </div>
         </div>

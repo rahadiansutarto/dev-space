@@ -1,0 +1,395 @@
+header {
+  position: relative;
+  padding: 137px 0 0;
+  background-color: var(--bg);
+
+  --time: 1000ms;
+  --easing: cubic-bezier(1, 0.05, 0.48, 0.99);
+}
+
+#title {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 11px;
+  line-height: 1;
+}
+
+.headline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+#title > h1 {
+  font-size: 88px;
+  color: var(--soot);
+}
+
+#title > h1 > :not(#version) {
+  background-color: var(--aluminum);
+  display: inline-block;
+  line-height: 1;
+  white-space: pre;
+}
+
+#title > h1 > #title-space-dyn {
+  display: inline-block;
+}
+#title > h1 > #title-space-sta {
+  display: none;
+}
+
+a {
+  color: currentColor;
+  transition: color 150ms var(--flick);
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+menu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 8px 22px 0 0;
+  color: var(--dark);
+}
+
+menu > a {
+  text-decoration: none;
+  font-size: 16.5px;
+  line-height: 21px;
+  transition: background-color 75ms var(--flick);
+}
+
+menu > a:hover {
+  color: unset;
+  background-color: var(--foam);
+}
+
+sup {
+  font-size: 0.6em;
+  vertical-align: top;
+  margin-left: -0.6em;
+}
+
+#version {
+  position: relative;
+  top: 10px;
+  left: 11px;
+  font-size: 11px;
+  vertical-align: top;
+}
+
+#departures {
+  position: relative;
+  left: -290px;
+  font-size: 44px;
+  line-height: 1.27;
+  margin: 0 0 132px;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    background-color: transparent;
+  }
+  50% {
+    background-color: var(--foam);
+  }
+}
+
+#departures .blink {
+  animation: blink 1s infinite steps(1);
+}
+
+#letter {
+  position: relative;
+  display: grid;
+  grid-template-columns: 155px 1fr;
+  gap: 187px;
+  margin: 185px 0 492px 114px;
+}
+
+#letter .comment {
+  width: 204px;
+}
+
+#brief {
+  font-size: 16.5px;
+  z-index: 1;
+}
+
+#brief pre {
+  position: relative;
+  top: -92px;
+  padding: 88px 66px 0;
+  line-height: 24.75px;
+}
+
+#newspaper-clipping {
+  position: absolute;
+  z-index: 1;
+  left: 836px;
+}
+
+#paperclip {
+  position: absolute;
+  z-index: 1;
+  top: -14px;
+  left: 1045px;
+}
+
+#badge {
+  position: absolute;
+  top: 258px;
+  left: -250px;
+  transition: transform 600ms var(--easing);
+  z-index: 1;
+}
+
+#badge:hover {
+  transform: rotate(3deg) translate(100px, -12px);
+}
+
+#highlighter {
+  position: absolute;
+  top: 804px;
+  left: 308px;
+}
+
+#planet {
+  position: absolute;
+  top: 152px;
+  left: -768px;
+}
+
+#ephemera {
+  position: relative;
+  height: 956px;
+}
+
+#ephemera .comment {
+  position: relative;
+  left: 231px;
+  width: 177px;
+}
+
+#boarding-pass {
+  position: absolute;
+  left: 342px;
+  top: 133px;
+}
+
+#receipt {
+  position: absolute;
+  top: 217px;
+  left: 84px;
+}
+
+#bag-tag {
+  position: absolute;
+  top: 396px;
+  left: 904px;
+  transform: rotate(270deg);
+}
+
+#ephemera-items {
+  height: 736px;
+  margin-top: 70px;
+}
+
+#ephemera-items > * {
+  transition: transform var(--time) var(--easing);
+}
+
+#ephemera-items:hover {
+  #boarding-pass {
+    transform: translate(20px, -24px) rotate(2deg);
+  }
+
+  #receipt {
+    transform: rotate(-3deg) translate(-96px, 12px);
+  }
+
+  #bag-tag {
+    transform: translate(60px, 20px) rotate(275deg);
+  }
+}
+
+#announce {
+  position: relative;
+  left: -170px;
+  width: 1065px;
+  font-size: 88px;
+  line-height: 1;
+}
+
+.highlight {
+  background-color: var(--foam);
+}
+
+@media screen and (max-width: 1115px) {
+  header {
+    padding: 132px 0 0;
+  }
+
+  #title > h1 > span {
+    margin-bottom: 6px;
+  }
+
+  #title > h1 > #title-space-dyn {
+    display: none;
+  }
+
+  #title > h1 > #title-space-sta {
+    display: initial;
+  }
+
+  .headline {
+    flex-direction: column;
+    gap: 38px;
+    line-height: 1.4;
+  }
+
+  menu {
+    margin: 0;
+    gap: 11px;
+  }
+
+  #letter {
+    margin: 110px 0 335px 0;
+    gap: 105px;
+  }
+
+  #newspaper-clipping {
+    left: 612px;
+  }
+
+  #paperclip {
+    left: 821px;
+  }
+
+  #badge {
+    left: -194px;
+  }
+
+  #highlighter {
+    top: 713px;
+    left: 416px;
+  }
+
+  #departures {
+    margin: 0 0 88px;
+  }
+
+  #ephemera {
+    height: 883px;
+  }
+
+  #receipt {
+    top: 204px;
+    left: -159px;
+  }
+
+  #boarding-pass {
+    top: 106px;
+    left: 87px;
+  }
+
+  #bag-tag {
+    top: 376px;
+    left: 586px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  header {
+    padding-top: 88px;
+  }
+
+  .headline {
+    gap: 33px;
+  }
+
+  #title > h1 {
+    font-size: 44px;
+    width: 256px;
+  }
+
+  #title > h1 > span {
+    margin-bottom: 2.5px;
+  }
+
+  #letter {
+    display: block;
+    margin: 88px 0 773px;
+  }
+
+  #brief {
+    position: relative;
+    left: -123px;
+  }
+
+  #badge {
+    top: 374px;
+    left: -76px;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  #newspaper-clipping {
+    top: 551px;
+    left: 156px;
+    z-index: 2;
+  }
+
+  #paperclip {
+    display: none;
+  }
+
+  #letter .comment {
+    position: absolute;
+    top: 1063px;
+    left: 113px;
+  }
+
+  #highlighter {
+    top: 1203px;
+    left: 0px;
+  }
+
+  #departures {
+    left: -100px;
+    font-size: 22px;
+    margin: 0 0 84px;
+  }
+
+  #ephemera {
+    height: 894px;
+    pointer-events: none;
+  }
+
+  #ephemera .comment {
+    position: relative;
+    left: 57px;
+  }
+
+  #boarding-pass {
+    top: 117px;
+    left: 57px;
+  }
+
+  #receipt {
+    top: 215px;
+    left: -286px;
+  }
+
+  #bag-tag {
+    top: 421px;
+    left: 292px;
+  }
+}

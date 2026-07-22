@@ -10,7 +10,7 @@ export function RenderCard({ index }: { index: number }) {
   const pct = Math.min(1, snap.fps / 60)
 
   return (
-    <Card index={index} label="Render" tag="LIVE" tagAlways>
+    <Card index={index} label="Render" tag="LIVE" tagAlways className="render-card">
       <div className="ring-wrap">
         <svg viewBox="0 0 110 110">
           <circle className="ring-bg" cx="55" cy="55" r={RING_R} />
@@ -28,7 +28,7 @@ export function RenderCard({ index }: { index: number }) {
           <small>FPS</small>
         </div>
       </div>
-      <div className="meta-row" style={{ marginTop: 'auto' }}>
+      <div className="meta-row render-meta">
         <span className="nowrap">Real-time<span className="unit"> FPS</span></span>
         <span className="nowrap">{snap.frameMs.toFixed(1)}<span className="unit"> MS</span></span>
       </div>

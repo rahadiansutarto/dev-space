@@ -45,6 +45,15 @@ export const SFX = {
   boop: { from: 600, to: 250, decay: 0.1, gain: 0.16 },
   focus: { from: 1300, decay: 0.025, gain: 0.06 },
   deselect: { from: 1200, decay: 0.045, gain: 0.13 },
+  page: [
+    { type: 'triangle', from: 980, to: 520, decay: 0.045, gain: 0.08 },
+    { type: 'sine', from: 420, to: 720, decay: 0.055, gain: 0.05, delay: 0.018 },
+    { type: 'square', from: 1600, to: 900, decay: 0.018, gain: 0.025, delay: 0.04 },
+  ],
+  release: [
+    { type: 'sine', from: 720, to: 280, decay: 0.08, gain: 0.1 },
+    { type: 'triangle', from: 380, to: 160, decay: 0.1, gain: 0.05, delay: 0.012 },
+  ],
   toggleOn: [
     { from: 2093, decay: 0.016, gain: 0.15 },
     { from: 3136, decay: 0.016, gain: 0.15, delay: 0.028 },
