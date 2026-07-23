@@ -15,6 +15,7 @@ export const subscriptions = [
   { name: 'YouTube', detail: 'Premium', cost: 'Rp 89.000', due: '17 Aug', cycle: 'monthly' },
   { name: 'Cursor', detail: 'Editor subscription', cost: '$20', due: '21st monthly', cycle: 'monthly' },
   { name: 'Goodnotes', detail: 'AI Notes, Docs, PDF', cost: 'Rp 169.000', due: '28 Jan 2027', cycle: 'yearly' },
+  { name: 'rfs-deck', detail: 'Cloudflare Domain', cost: '$11', due: 'Annual', cycle: 'yearly' },
 ]
 
 export const gymWeek = [
