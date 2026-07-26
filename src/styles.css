@@ -229,9 +229,77 @@ canvas{display:block;width:100%;height:100%}
 .priority-panel,.subscription-panel{
   flex:1;min-height:0;display:flex;flex-direction:column;
 }
-.subscription-panel-meta{margin-top:6px}
+.subscription-panel-top{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px;
+}
+.subscription-panel-meta{margin:0}
+.subscription-actions{display:flex;gap:6px;flex:none}
+.subscription-actions button{
+  appearance:none;border:1px solid var(--border-visible);border-radius:0;background:var(--surface-raised);
+  color:var(--text-primary);padding:6px 10px;cursor:pointer;
+  font:700 10px/1 'Space Mono',monospace;letter-spacing:.1em;text-transform:uppercase;
+}
+.subscription-actions button:disabled{opacity:.35;cursor:not-allowed}
 .subscription-panel-rows{margin-top:10px}
 .subscription-panel-foot{margin-top:10px}
+.subscription-modal{width:min(480px,100%)}
+.subscription-form{
+  display:flex;flex-direction:column;gap:12px;padding:18px 24px 24px;overflow-y:auto;
+}
+.subscription-form label,.subscription-cycle{display:flex;flex-direction:column;gap:6px}
+.subscription-form label span,.subscription-cycle legend{
+  font:700 10px/1 'Space Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--text-secondary);
+}
+.subscription-form input{
+  min-width:0;border:1px solid var(--border);border-radius:0;background:#141414;color:var(--text-display);
+  font:400 13px/1.3 'Space Grotesk',sans-serif;padding:11px 12px;
+}
+.subscription-form input:focus{outline:none;border-color:var(--border-visible)}
+.subscription-form input::placeholder{color:var(--text-disabled)}
+.subscription-cycle{border:none;padding:0;margin:0}
+.subscription-cycle-tabs{display:flex;gap:6px}
+.subscription-cycle-tabs button{
+  flex:1;appearance:none;border:1px solid var(--border);border-radius:0;background:transparent;
+  color:var(--text-secondary);padding:10px 12px;cursor:pointer;
+  font:700 10px/1 'Space Mono',monospace;letter-spacing:.1em;text-transform:uppercase;
+}
+.subscription-cycle-tabs button.on{
+  border-color:var(--border-visible);background:var(--surface-raised);color:var(--text-display);
+}
+.subscription-form-actions{
+  display:flex;justify-content:flex-end;gap:8px;margin-top:4px;
+}
+.subscription-form-actions button,.subscription-remove-actions button{
+  appearance:none;border:1px solid var(--border-visible);border-radius:0;background:var(--surface-raised);
+  color:var(--text-display);padding:10px 14px;cursor:pointer;
+  font:700 10px/1 'Space Mono',monospace;letter-spacing:.1em;text-transform:uppercase;
+}
+.subscription-form-actions button.ghost{
+  background:transparent;border-color:var(--border);color:var(--text-secondary);
+}
+.subscription-form-actions button:disabled{opacity:.35;cursor:not-allowed}
+.subscription-remove-list{
+  display:flex;flex-direction:column;gap:6px;padding:18px 24px 0;overflow-y:auto;max-height:min(420px,50dvh);
+}
+.subscription-remove-row{
+  display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;
+  appearance:none;border:1px solid var(--border);border-radius:0;background:transparent;
+  color:inherit;padding:12px;cursor:pointer;
+}
+.subscription-remove-row.on{border-color:var(--border-visible);background:var(--surface-raised)}
+.subscription-check{
+  width:18px;height:18px;flex:none;margin-top:1px;
+  border:1px solid var(--border-visible);display:flex;align-items:center;justify-content:center;
+  font:700 11px/1 'Space Mono',monospace;color:var(--utility-orange);
+}
+.subscription-remove-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+.subscription-remove-copy strong{
+  font:600 14px/1.2 'Space Grotesk',sans-serif;color:var(--text-display);
+}
+.subscription-remove-copy .dim{
+  font:400 11px/1.3 'Space Mono',monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--text-secondary);
+}
+.subscription-remove-actions{padding:16px 24px 24px}
 .priority-head{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;margin-top:8px}
 .priority-score{
   width:48px;height:48px;border:1px solid var(--border-visible);border-radius:12px;
